@@ -1,0 +1,8 @@
+ticker,weight,asset_class
+SPY,0.30,Equity
+QQQ,0.15,Equity
+AGG,0.20,Fixed Income
+TLT,0.10,Fixed Income
+GLD,0.10,Commodity
+BTC-USD,0.08,Crypto
+ETH-USD,0.07,Crypto
